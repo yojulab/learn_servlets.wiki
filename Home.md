@@ -1,0 +1,2 @@
+- **https://www.javatpoint.com/servlet-tutorial**
+- https://www.w3schools.blog/servlet-tutorial
