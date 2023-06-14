@@ -1,4 +1,4 @@
-- Dynamic Web Page를 만들 때 사용되는 자바 기반 기술
+- Dynamic Web Page를 만들 때 사용되는 자바 기반 웹 기술
 
 ## web server vs web application server
 - web server : 웹 브라우저와 같은 "클라이언트" 로 부터 HTTP 프로토콜로 요청을 받고, 요청에 대해 HTML 문서와 같은 정적인 웹 페이지를 응답해주는 소프트웨어
